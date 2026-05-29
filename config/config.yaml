@@ -1,0 +1,9 @@
+server:
+  port: "4000"
+  host: "0.0.0.0"
+
+database:
+  dsn: "postgres://postgres:1234@localhost:5432/cafe_system?sslmode=disable"
+
+secret:
+  secretCode: "thisisthesamplesecretcode"
